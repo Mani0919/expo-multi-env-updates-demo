@@ -1,50 +1,33 @@
-# Welcome to your Expo app 👋
+# 🚀 Expo Multi-Environment Setup with EAS Updates
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This project demonstrates how to configure and manage **multiple environments** (`development`, `preview`, and `production`) in an Expo app using **EAS Build** and **EAS Update**.
 
-## Get started
+With this setup, you can:
+- Create separate builds for each environment.
+- Publish **OTA (Over-The-Air)** updates without rebuilding.
+- Keep your staging and production releases completely isolated.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 📦 Project Overview
 
-2. Start the app
+| Environment | EAS Channel | EAS Branch | Build Profile | Example Bundle ID / Package | Purpose |
+|--------------|--------------|-------------|----------------|-----------------------------|----------|
+| Development | `development` | `development` | `dev` | `com.aits.envs.dev` | Internal testing |
+| Preview | `preview` | `preview` | `preview` | `com.aits.envs.preview` | QA / staging |
+| Production | `production` | `production` | `production` | `com.aits.envs` | Live app |
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🧩 Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- 🌐 Environment-specific configuration via `app.config.ts`
+- ⚙️ Dynamic app name, icon, and bundle ID per environment
+- 🔄 EAS Update channels for OTA deployment
+- 📱 Easy switching between environments
+- 🧠 Typed routes enabled (`expo-router`)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
 
-When you're ready, run:
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
